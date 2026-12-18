@@ -31,19 +31,21 @@
     "build": 683
   },
   "ios": {
-    "version": "4.22.195",
-    "url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.195/LVTField_v4.22.195.ipa",
-    "ipa_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.195/LVTField_v4.22.195.ipa",
-    "download_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.195/LVTField_v4.22.195.ipa",
-    "sha256": "259d4e90adafb5fb4e2446ac10b61ef2b6ff33eb423d5f24fdca5b83852142b0",
+    "version": "4.22.196",
+    "build_number": 683,
+    "build": 683,
+    "url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.196/LVTField_v4.22.196.ipa",
+    "ipaUrl": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.196/LVTField_v4.22.196.ipa",
+    "download_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.196/LVTField_v4.22.196.ipa",
+    "sha256": "6ff5157e03a4a5bfdaab12afb661ddcb190efb078afe73415a0d1da022cf9d01",
+    "size_mb": 50.6,
+    "release_date": "2026-12-18",
     "changelog_vi": "Có bản cập nhật mới",
     "changelog_en": "New update available",
     "changelog": "Có bản cập nhật mới",
     "releaseNotes": "Có bản cập nhật mới",
     "force": false,
     "force_update": false,
-    "mandatory": false,
-    "build_number": 682,
-    "build": 682
+    "mandatory": false
   }
 }
