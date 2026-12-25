@@ -1,8 +1,8 @@
 {
-  "version": "4.22.215",
-  "url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.215/LVTField_v4.22.215.apk",
-  "apkUrl": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.215/LVTField_v4.22.215.apk",
-  "download_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.215/LVTField_v4.22.215.apk",
+  "version": "4.22.216",
+  "url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.216/LVTField_v4.22.216.apk",
+  "apkUrl": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.216/LVTField_v4.22.216.apk",
+  "download_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.216/LVTField_v4.22.216.apk",
   "changelog_vi": "Update sync data structure",
   "changelog_en": "Update sync data structure",
   "changelog": "Update sync data structure",
@@ -10,14 +10,14 @@
   "force": false,
   "force_update": false,
   "mandatory": false,
-  "build_number": 702,
-  "buildNumber": 702,
+  "build_number": 703,
+  "buildNumber": 703,
   "release_date": "2026-12-25",
   "android": {
-    "version": "4.22.215",
-    "url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.215/LVTField_v4.22.215.apk",
-    "apkUrl": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.215/LVTField_v4.22.215.apk",
-    "download_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.215/LVTField_v4.22.215.apk",
+    "version": "4.22.216",
+    "url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.216/LVTField_v4.22.216.apk",
+    "apkUrl": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.216/LVTField_v4.22.216.apk",
+    "download_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.216/LVTField_v4.22.216.apk",
     "changelog_vi": "Update sync data structure",
     "changelog_en": "Update sync data structure",
     "changelog": "Update sync data structure",
@@ -25,16 +25,16 @@
     "force": false,
     "force_update": false,
     "mandatory": false,
-    "build_number": 702,
-    "buildNumber": 702,
-    "build": 702
+    "build_number": 703,
+    "buildNumber": 703,
+    "build": 703
   },
   "ios": {
-    "version": "4.22.215",
-    "url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.215/LVTField_v4.22.215.ipa",
-    "ipaUrl": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.215/LVTField_v4.22.215.ipa",
-    "download_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.215/LVTField_v4.22.215.ipa",
-    "build_number": 702,
+    "version": "4.22.216",
+    "url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.216/LVTField_v4.22.216.ipa",
+    "ipaUrl": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.216/LVTField_v4.22.216.ipa",
+    "download_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.216/LVTField_v4.22.216.ipa",
+    "build_number": 703,
     "release_date": "2026-12-25"
   }
 }
