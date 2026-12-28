@@ -1,8 +1,8 @@
 {
-  "version": "4.22.239",
-  "url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.239/LVTField_v4.22.239.apk",
-  "apkUrl": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.239/LVTField_v4.22.239.apk",
-  "download_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.239/LVTField_v4.22.239.apk",
+  "version": "4.22.240",
+  "url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.240/LVTField_v4.22.240.apk",
+  "apkUrl": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.240/LVTField_v4.22.240.apk",
+  "download_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.240/LVTField_v4.22.240.apk",
   "changelog_vi": "Update the Name images",
   "changelog_en": "Update the Name images",
   "changelog": "Update the Name images",
@@ -10,14 +10,14 @@
   "force": false,
   "force_update": false,
   "mandatory": false,
-  "build_number": 726,
-  "buildNumber": 726,
-  "release_date": "2026-12-28",
+  "build_number": 727,
+  "buildNumber": 727,
+  "release_date": "2026-12-29",
   "android": {
-    "version": "4.22.239",
-    "url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.239/LVTField_v4.22.239.apk",
-    "apkUrl": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.239/LVTField_v4.22.239.apk",
-    "download_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.239/LVTField_v4.22.239.apk",
+    "version": "4.22.240",
+    "url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.240/LVTField_v4.22.240.apk",
+    "apkUrl": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.240/LVTField_v4.22.240.apk",
+    "download_url": "https://github.com/locvutrunglvt/LVTField-Update/releases/download/v4.22.240/LVTField_v4.22.240.apk",
     "changelog_vi": "Update the Name images",
     "changelog_en": "Update the Name images",
     "changelog": "Update the Name images",
@@ -25,7 +25,7 @@
     "force": false,
     "force_update": false,
     "mandatory": false,
-    "build_number": 726,
-    "build": 726
+    "build_number": 727,
+    "build": 727
   }
 }
